@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kodali Madhu Kanth | Profile</title>
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<main>
+  <div class="cover">
+    <svg class="landscape" viewBox="0 0 416 168" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="sky" x2="0" y2="1">
+          <stop stop-color="var(--sky)"/>
+          <stop offset=".72" stop-color="var(--horizon)"/>
+        </linearGradient>
+        <path id="pine" d="M0 0 -5 15 -2 14 -8 25 -4 24 -11 36 -1 34 -1 41 1 41 1 34 11 36 4 24 8 25 2 14 5 15Z"/>
+      </defs>
+      <rect width="416" height="168" fill="url(#sky)"/>
+      <mask id="phase">
+        <rect width="416" height="168" fill="white"/>
+        <circle class="sun" cx="144" cy="55" r="26" fill="black"/>
+      </mask>
+      <circle cx="132" cy="64" r="29" fill="#fff6cc" mask="url(#phase)"/>
+      <path fill="#779f99" d="M0 89 63 64 103 83 163 66 186 72 248 37 317 77 382 58 416 74V168H0Z"/>
+      <path fill="#487d7e" d="M0 55 52 78 76 81 150 112 195 88 218 94 292 68 371 98 416 85V168H0Z"/>
+      <path fill="#28585f" d="M0 90Q60 96 124 122T269 115L344 88 416 77V168H0Z"/>
+      <g fill="#133b40">
+        <path d="M0 107Q51 116 117 149L198 168Q310 152 416 103V168H0Z"/>
+        <use href="#pine" transform="translate(12 58) scale(1.6)"/>
+        <use href="#pine" x="34" y="85"/>
+        <use href="#pine" transform="translate(52 78) scale(1.4)"/>
+        <use href="#pine" x="72" y="98"/>
+        <use href="#pine" x="96" y="107"/>
+        <use href="#pine" x="327" y="105"/>
+        <use href="#pine" x="348" y="98"/>
+        <use href="#pine" transform="translate(365 77) scale(1.3)"/>
+        <use href="#pine" x="384" y="83"/>
+        <use href="#pine" transform="translate(405 52) scale(1.6)"/>
+      </g>
+    </svg>
+    <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path class="moon" d="M21 13A9 9 0 1 1 11 3 7 7 0 0 0 21 13Z"/>
+        <g class="sun">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+        </g>
+      </svg>
+    </button>
+  </div>
+  <div class="details">
+    <div class="avatar" aria-hidden="true">M</div>
+    <h1>Kodali Madhu Kanth</h1>
+    <p class="role">Fullstack Developer</p>
+    <section>
+      <h2>Technical skills</h2>
+      <ul class="skills">
+        <li>React</li>
+        <li>AWS</li>
+        <li>Node.js</li>
+        <li>Python</li>
+      </ul>
+    </section>
+    <section aria-labelledby="journey-heading">
+      <h2 id="journey-heading">Career journey</h2>
+      <ol class="timeline" role="list">
+        <li>
+          <h3>Datman</h3>
+          <p>Software Developer · 8 months</p>
+          <p class="experience-focus">Payment integrations</p>
+        </li>
+        <li>
+          <h3>ProdeskIT</h3>
+          <p>Full Stack Developer Intern · 5 months</p>
+        </li>
+      </ol>
+    </section>
+    <a class="profile-download" download="profile.txt" hidden>Download profile</a>
+  </div>
+</main>
+</body>
+</html>
